@@ -1,4 +1,4 @@
-# Vertex Labs — Full-Stack Site
+# Argaa Tech Solutions — Full-Stack Site
 
 Node.js + Express + MySQL backend, React (Vite) frontend. Multipage, responsive,
 with a contact form, portfolio, public FAQ (you reply), a general AI chatbot,
