@@ -7,7 +7,7 @@ questions, Claude answers only from that document).
 
 ## Structure
 ```
-vertex-labs/
+# Argaa Tech/
   backend/    Express API + MySQL
   frontend/   React (Vite) site
 ```
